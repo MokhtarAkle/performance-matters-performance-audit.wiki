@@ -1,3 +1,7 @@
+# Gekozen website: [hva.nl](https://www.hva.nl/)
+  
+![image](https://user-images.githubusercontent.com/45001009/234525666-59bbab65-3b69-4fa8-8465-4d87d825fe1a.png)
+
 # Largest Contentful Paint (LCP)
 
 ## Uitleg
