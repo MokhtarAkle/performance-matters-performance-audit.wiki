@@ -143,3 +143,7 @@ While analyzing your code in the Performance panel you might discover that the m
   
 ### Inefficient JavaScript statements
 For example, after analyzing your code in the Performance panel, suppose you see a call to `document.querySelectorAll('a')` that returns 2000 nodes. Refactoring your code to use a more specific selector that only returns 10 nodes should improve your TBT score.
+
+## Reflectie en gebruik
+
+Door dit onderzoek te doen heb ik voor het eerst informatie over de performance van een site en hoe ik deze kan verbeteren. Voor deze deeltaak was het een mysterie waarom een pagina slomer of sneller was buiten de hoeveelheid javascript of ongeoptimaliseerde code. Door te leren wat precies een effect heeft kan ik in toekomstige projecten rekening houden met dit vanaf het begin. Dit bestaat bijvoorbeeld uit altijd een width en height meegeven aan een image, proberen gebruik te maken van webp en avif wanneer mogelijk en het aanbieden van meerdere formaten voor media. Uiteraard zal niet alles perfect zijn maar omdat ik nu weet dat deze tool bestaat, kan ik in de toekomst tijdens de testfase van een product focussen op de performance en deze verbeteren voor inlevering.
